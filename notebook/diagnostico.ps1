@@ -15,3 +15,4 @@ Get-CimInstance Win32_StartupCommand | Select-Object Name, Command | Format-Tabl
 Write-Host "`n=== MAIS PESADOS AGORA (memoria) ==="
 Get-Process | Sort-Object WorkingSet -Descending | Select-Object -First 10 Name, @{n='MB';e={[math]::Round($_.WorkingSet/1MB)}} | Format-Table -AutoSize
 Write-Host "Pronto. Tire uma foto desta tela e mande para o Muse."
+Read-Host "Aperte Enter para fechar"
